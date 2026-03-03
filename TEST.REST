@@ -1,0 +1,70 @@
+### Register
+POST http://localhost:8080/api/auth/register
+content-type: application/json
+
+{
+  "username": "xyz",
+  "password": "xyz123",
+  "role": "admin"
+}
+
+
+### Login
+POST http://localhost:8080/api/auth/login
+content-type: application/json
+
+{
+  "username": "pranav",
+  "password": "pranav123"
+}
+
+
+### Logout
+POST http://localhost:8080/api/auth/logout
+content-type: application/json
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OWQ4NmJkMzEzMTYyNWE0MWRiMDBlYiIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzcyNDMyODg2LCJleHAiOjE3NzI0MzY0ODZ9.1a2iEguQnJhmjXeDJ4EWwdUusb0X02ih-0E0ssmhJw8
+
+
+### User Routes
+GET http://localhost:8080/api/users/user
+content-type: application/json
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OWQ4NmJkMzEzMTYyNWE0MWRiMDBlYiIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzcyNDMyODg2LCJleHAiOjE3NzI0MzY0ODZ9.1a2iEguQnJhmjXeDJ4EWwdUusb0X02ih-0E0ssmhJw8
+
+
+### Get Own Profile
+GET http://localhost:8080/api/profile/me
+content-type: application/json
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OWQ4NmJkMzEzMTYyNWE0MWRiMDBlYiIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzcyNDMyODg2LCJleHAiOjE3NzI0MzY0ODZ9.1a2iEguQnJhmjXeDJ4EWwdUusb0X02ih-0E0ssmhJw8
+
+
+### Update Own Profile
+PUT http://localhost:8080/api/profile/me
+content-type: application/json
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OWQ4NmJkMzEzMTYyNWE0MWRiMDBlYiIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzcyNDMyODg2LCJleHAiOjE3NzI0MzY0ODZ9.1a2iEguQnJhmjXeDJ4EWwdUusb0X02ih-0E0ssmhJw8
+
+{
+  "fullname": "Isha Patil",
+  "email": "isha@mail.com",
+  "phoneNo": "8012230041",
+  "bio": "",
+  "profileImageUrl": "",
+  "address": {
+    "street": "Flat 12, Sai Darshan Apartments, FC Road, Shivajinagar",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "zip": "411005",
+    "country": "India"
+  }
+}
+
+
+### Delete Own Profile
+DELETE http://localhost:8080/api/profile/me
+content-type: application/json
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OWQ4NmJkMzEzMTYyNWE0MWRiMDBlYiIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzcyNDMyODg2LCJleHAiOjE3NzI0MzY0ODZ9.1a2iEguQnJhmjXeDJ4EWwdUusb0X02ih-0E0ssmhJw8
+
+
+### Admin can access all Users
+GET http://localhost:8080/api/profile/699d86b13131625a41db00e7
+content-type: application/json
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OWQ4NmJkMzEzMTYyNWE0MWRiMDBlYiIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzcyNDMyODg2LCJleHAiOjE3NzI0MzY0ODZ9.1a2iEguQnJhmjXeDJ4EWwdUusb0X02ih-0E0ssmhJw8
